@@ -1,0 +1,13 @@
+@media (max-width:768px){
+
+.forecast-container{
+flex-direction:column;
+align-items:center;
+}
+
+.forecast-card{
+margin-bottom:10px;
+width:80%;
+}
+
+}
