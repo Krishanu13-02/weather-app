@@ -113,7 +113,5 @@ This project can be deployed using:
 
 ---
 
-# 👨‍💻 Author
 
-Student Project – Week 4
-Frontend Integration & API Project
+
